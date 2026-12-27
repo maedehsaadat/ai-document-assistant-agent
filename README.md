@@ -4,9 +4,9 @@ A lightweight document Q&A agent built with Python, LangChain, LangGraph, OpenRo
 
 ## 🚀 Live Demo
 
-**Try the application:** [Open AI Document Assistant Agent](ADD_YOUR_LIVE_DEMO_LINK_HERE)
+**Try the application:** [Open AI Document Assistant Agent](https://ai-document-assistant-agent-bo7ahq6zidj97o6wd2oiyu.streamlit.app/)
 
-*Live demo coming soon.*
+
 
 ## Features
 
